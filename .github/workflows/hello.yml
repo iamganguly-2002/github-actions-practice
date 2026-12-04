@@ -12,6 +12,6 @@ jobs:
   say-hello:
     runs-on: ubuntu-latest
     steps:
-      - name: say hello to everyone background: 
+      - name: say hello to everyone background
         run: echo "Hello Dosto"
   
